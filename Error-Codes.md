@@ -1,5 +1,3 @@
-# beatmania IIDX INFINITAS Error Code guide
-
 You may encounter a couple of error messages while playing beatmania IIDX INFINITAS. Most of these messages are not all that helpful in telling you what happened, even if you do understand Japanese, but they do include a certain code that relates to a specific error. Even worse, you may not find any information pertaining to said errors, even if you tried to look them up on some obscure Japanese forum. That being said, this page will serve as a reference for known error codes you may come across.
 
 **NOTICE FOR WINDOWS USERS:** Because this GitHub repository is centered around getting beatmania IIDX INFINITAS working on Linux, there may be some terms you may not be familiar with.
