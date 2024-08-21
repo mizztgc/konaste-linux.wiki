@@ -1,3 +1,3 @@
 Welcome to the infinitas-for-linux wiki!
 
-### This page is under construction.
+This wiki page serves as a guide for running beatmania IIDX INFINITAS on Linux. **Also, this is still under construction.**
