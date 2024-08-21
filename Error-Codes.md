@@ -8,16 +8,16 @@ You may encounter a couple of error messages while playing beatmania IIDX INFINI
 Login token error. This occurs when you try to run the game with a token that has already been used, or is invalid. Remember that these tokens can only be used _once_.
 
 ### 5-1501-0003
-Display error. Occurs when you're attempting to run the game at an unsupported resolution and/or refresh rate. To fix this issue, set your resolution to either 1280x720 or 1920x1080, and set your refresh rate to 60Hz (or 120Hz if supported by your display). Running the game within a Wine virtual desktop or gamescope session can fix this issue as well.
+Display error. Occurs when you're attempting to run the game at an unsupported resolution and/or refresh rate. To fix this issue, set your resolution to either 1280x720 or 1920x1080, and your refresh rate to 60Hz (or 120Hz if supported by your display). Running the game within a Wine virtual desktop or gamescope session can fix this issue as well.
 
 ### 5-1501-0025
-Audio error. Make sure the game's audio setting is set to WASAPI (shared) and not WASAPI (Exclusive).
+Audio error. Make sure the game's WASAPI setting is set to **共有モード** (shared) and not **排他モード** (exclusive).
 
 ### 5-1502-0042
 The e-amusement Cloud servers are down for maintenance. Occurs daily between 5am-7am JST (8pm-10pm UTC).
 
 ### 5-1505-0005
-Audio error. Make sure your preferred audio device is enabled.
+Audio error. Make sure your preferred audio device is connected and/or enabled.
 
 ### 5-1512-1041
 Network error. Cause for this is unknown.
