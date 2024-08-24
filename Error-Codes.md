@@ -10,6 +10,8 @@ Login token error. This occurs when you try to run the game with a token that ha
 ### 5-1501-0003
 Display error. Occurs when you're attempting to run the game at an unsupported resolution and/or refresh rate. To fix this issue, set your resolution to either 1280x720 or 1920x1080, and your refresh rate to 60Hz (or 120Hz if supported by your display). Running the game within a Wine virtual desktop or gamescope session can fix this issue as well.
 
+**This error usually appears when you run the game in a Wayland session, and your refresh rate is set to a value higher than 120Hz**
+
 ### 5-1501-0025
 Audio error. Make sure the game's WASAPI setting is set to **共有モード** (shared) and not **排他モード** (exclusive).
 
