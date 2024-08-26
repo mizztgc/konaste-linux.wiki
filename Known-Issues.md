@@ -23,6 +23,7 @@ This is more than likely due to Flatpak's sandboxed nature, especially given the
 Even the songs in this game have issues as well, of which I have no idea how to fix. Here's a list of songs that have issues:
 * **rough percussionythm** has awkward keysounding on all difficulties
 * **共鳴遊戯の華**'s overlay crashes the game
+  * The reason appears to be a Wine 9.15-related issue.
 
 # MISC
 Any miscellaneous isues belong here.
