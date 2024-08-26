@@ -34,5 +34,3 @@ Tells the script to give PulseAudio a specified amount of time (in ms) to delay 
 
 ### env_vars
 Passes the specified environment variables to the script for use with beatmania IIDX INFINITAS.
-    example:
-       `env_vars=( DXVK_FILTER_DEVICE_NAME="AMD Radeon Graphics" WINEESYNC=1 )`
