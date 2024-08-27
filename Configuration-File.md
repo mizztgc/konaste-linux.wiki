@@ -8,11 +8,6 @@ Specifies the path to the Wineprefix directory. This will default to `~/.local/s
 ### customWineDir
 Specifies the path to a custom Wine build. Leaving this option blank will have the script attempt to use your distro's native build of Wine, or the executable located within your PATH environment variable. _**Do not point this directly to the Wine executable.**_
 
-### use_flatpak
-Forces the game to use the Flatpak build of Wine instead of your system's native build. Useful if you run a distribution that has an out-of-date build of Wine, is immutable by design, or if you run a Steam Deck. _**This option will override `customWineDir`.**_
-
-**WARNING:** Due to Flatpak's sandboxed design, you may have issues with downloading the base beatmania IIDX INFINITAS game, as well as song data (keysounds, movies, overlays, etc.). It is _**HIGHLY RECOMMENDED**_ to use a native or custom build of Wine to prevent issues like these from appearing. However, if you use a stable distro like Debian and/or only have access to a version of Wine older than 9.x, _you may need to switch over to your distro's unstable repository, or install a more up-to-date distro._
-
 ### use_winevd
 Forces the game to run within a Wine virtual desktop. Useful if you have issues with Wayland.
 
