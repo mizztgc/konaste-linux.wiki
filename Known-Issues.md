@@ -8,7 +8,7 @@ If you ever do come across any issues I may have missed, create an issue!
 Despite Wayland being a newer protocol meant to replace the archaic Xorg, it still has its fair share of issues, and is also the reason why I'm recommending you play on Xorg.
 
 ### Game fails to start with 5-1501-0003 error
-This is because the game is unable to find a suitable display mode, but mostly has to do with your current refresh rate. Because of how Wayland is programmed, applications aren't able to see any available refresh rate other than the one you have currently set. Setting your refresh rate to either 60Hz or 120Hz can solve this issue, but may be an annoyance for some. Running the game in a Wine virtual desktop can also fix this issue, IF you're willing to play in windowed mode on higher-res displays.
+See [Error Codes/5-1501-0003](https://github.com/mizztgc/infinitas-for-linux/wiki/Error-Codes#5-1501-0003).
 
 ### Error messages show no text
 This is due to Wine's Wayland driver.
