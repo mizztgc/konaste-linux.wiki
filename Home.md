@@ -21,7 +21,7 @@ If you're wondering why there needs to be a whole script for this game, this scr
 * Start the game launcher when a login URI is passed to the script
 * Create a virtual output so you can actually hear the music (and your inaccuracy)
 
-Oh, and when I mean "install", I actually mean just extract the files directly from the INFINITAS installer, and throw them into a Wineprefix. Running the installer normally doesn't want to work properly under Wine, regardless of what settings you choose, what Wine builds you run the installer with, nor using utilities like Bottles/Lutris, IT JUST DOESN'T WANT TO WORK. Thanks for making it way harder than it should, _konmai_.
+~Oh, and when I mean "install", I actually mean just extract the files directly from the INFINITAS installer, and throw them into a Wineprefix. Running the installer normally doesn't want to work properly under Wine, regardless of what settings you choose, what Wine builds you run the installer with, nor using utilities like Bottles/Lutris, IT JUST DOESN'T WANT TO WORK. Thanks for making it way harder than it should, _konmai_.~
 
 # Special thanks
 * [This Reddit thread](https://www.reddit.com/r/bemani/comments/yardc2/anyone_run_their_konasute_infinitas_sdvx_etc/) [(this comment specifically)](https://www.reddit.com/r/bemani/comments/yardc2/comment/ke5z7mi/)
