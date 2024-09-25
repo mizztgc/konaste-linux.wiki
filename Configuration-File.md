@@ -1,3 +1,5 @@
+# AS OF RIGHT NOW, THE CONFIGURATION FILE IS NOT BEING USED.
+
 Infinitas for Linux will create a configuration file to help remember your choices from when you ran the install script. This file is located at `~/.config/konaste/infinitas.conf`. This page contains a list of options you can set for running beatmania IIDX INFINITAS:
 
 ***
