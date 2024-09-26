@@ -14,6 +14,9 @@ See [Error Codes/5-1501-0003](https://github.com/mizztgc/infinitas-for-linux/wik
 This is due to Wine's Wayland driver.
 
 # FLATPAK
+
+**FLATPAK IS NOT SUPPORTED AT THE MOMENT**
+
 As much as I really want to keep supporting Flatpak, its long command syntax combined with Bash seeing the syntax as one whole command (`bash: flatpak run <blah blah blah> org.winehq.Wine start <blah blah blah>: command not found`) makes me want to pull out every strand of hair on my scalp.
 
 ### Error code 5-1564-5011 / Failed to download (any) data (-7)
@@ -21,9 +24,10 @@ This is more than likely due to Flatpak's sandboxed nature, especially given the
 
 # SONG RELATED
 Even the songs in this game have issues as well, of which I have no idea how to fix. Here's a list of songs that have issues:
-* **rough percussionythm** has awkward keysounding on all difficulties
-* **共鳴遊戯の華**'s overlay crashes the game
-  * The reason appears to be related to Wine 9.15. Downgrading to Wine 9.14 or using an older 9.x custom build can fix this.
+* Songs from HEROIC VERSE and later may have awkward/delayed keysounds
+  * This is speculated to be related to a new audio container beatmania IIDX INFINITAS uses for the newer songs. Some examples include *rough percussionythm* and *ORCA*.
+* Songs that use overlays that involve Q-Pro characters (unavailable in IIDX INFINITAS) crash the game
+  * The reason appears to be related to Wine 9.15.
 
 # MISC
 Any miscellaneous isues belong here.
