@@ -25,15 +25,6 @@ See [Error Codes/5-1501-0003](https://github.com/mizztgc/infinitas-for-linux/wik
 ### Error messages show no text
 This is due to Wine's Wayland driver.
 
-# FLATPAK
-
-**FLATPAK IS NOT SUPPORTED AT THE MOMENT**
-
-As much as I really want to keep supporting Flatpak, its long command syntax combined with Bash seeing the syntax as one whole command (`bash: flatpak run <blah blah blah> org.winehq.Wine start <blah blah blah>: command not found`) makes me want to pull out every strand of hair on my scalp.
-
-### Error code 5-1564-5011 / Failed to download (any) data (-7)
-This is more than likely due to Flatpak's sandboxed nature, especially given the fact that the prefix is outside of Wine's designated application data folder. I'm still looking at trying to find a way to fix this issue.
-
 # SONG RELATED
 Even the songs in this game have issues as well, of which I have no idea how to fix. Here's a list of songs that have issues:
 * Songs from HEROIC VERSE and later may have awkward/delayed keysounds
