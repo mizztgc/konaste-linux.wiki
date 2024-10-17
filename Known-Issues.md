@@ -39,4 +39,4 @@ Even the songs in this game have issues as well, of which I have no idea how to 
 * Songs from HEROIC VERSE and later may have awkward/delayed keysounds
   * This is speculated to be related to a new audio container beatmania IIDX INFINITAS uses for the newer songs. Some examples include *rough percussionythm* and *ORCA*.
 * Songs that use overlays that involve Q-Pro characters (unavailable in IIDX INFINITAS) crash the game
-  * The reason appears to be related to Wine 9.15.
+  * Setting the MOVIE option to OFF can fix this
