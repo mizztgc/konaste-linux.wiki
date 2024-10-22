@@ -1,5 +1,3 @@
-# KNOWN ISSUES
-
 Due to Linux's nature, you are bound to have issues with playing beatmania IIDX INFINTIAS. This could be due to factors such as your build of Wine, the distribution you're playing on, or even some bug within the game's code that somehow passed QA. This page is dedicated to known issues that are present when playing beatmania IIDX INFINITAS on Linux.
 
 If you ever do come across any issues I may have missed, create an issue!
