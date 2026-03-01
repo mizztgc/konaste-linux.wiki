@@ -22,7 +22,7 @@ This page covers various error codes you may come across while playing.
 
 ### 5-1501-0042
 
-The e-amusement Cloud servers are down for maintenance.
+The e-amusement servers are down for maintenance.
 
 ### 5-1512-1041
 
