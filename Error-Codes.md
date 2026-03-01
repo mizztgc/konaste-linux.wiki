@@ -44,11 +44,17 @@ Unknown. Possibly related to your internet.
 
 **FPS check error**. You'll mainly see this if beatmania IIDX INFINITAS is running at a FPS higher than 60 or 120, depending on what mode you're using.
 
-Also, _please don't mess with your refresh rate setting while the game is running_.
+> [!WARNING]
+> Do ***NOT*** adjust your display's refresh rate while the game is running!
 
 ### 5-1601-0013
 
 The beatmania IIDX INFINITAS launcher is unable to locate the registry keys for either the install directory (`InstallDir`), resource directory (`ResourceDir`), or both.
+
+> [!TIP]
+> You can use Regedit or `reg query` to check if the keys exist, and add them if necessary:
+>
+> <img width="897" height="530" alt="A terminal output showing the keys of 'HKLM\SOFTWARE\KONAMI\beatmania IIDX INFINITAS' and a Regedit window showing the same" src="https://github.com/user-attachments/assets/75a4f4c1-224d-4d42-af0c-7ecde240359d" />
 
 ### 5-1601-0016
 
@@ -81,4 +87,5 @@ Same as above, but the fault is within `ResourceDir` instead.
 ## ボンバーガール // Bomber Girl
 
 *\<placeholder\>*
+
 
