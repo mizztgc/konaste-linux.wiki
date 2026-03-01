@@ -1,0 +1,84 @@
+This page covers various error codes you may come across while playing.
+
+> [!NOTE]
+> - Not all error codes are covered on this page.
+> - As of right now, only **beatmania IIDX INFINITAS** is covered.
+
+---
+
+## beatmania IIDX INFINITAS
+
+### 5-1501-0003
+
+**Display initialization error**. The game was unable to find a suitable refresh rate to run at. If you are on a Wayland session, you must manually adjust your refresh rate to 60Hz (or 120Hz, if supported by your display).
+
+### 5-1501-0005
+
+**Audio error**. Make sure your preferred audio device is connected and/or enabled within your DE/WM's settings.
+
+### 5-1501-0025
+
+**Audio initialization error**. As of writing this, Wine does not support WASAPI Exclusive Mode, and running IIDX in this mode will cause the game to complain about not being able to find an audio device to use. To fix this, ensure your audio mode is set to **共有モード (Shared Mode)** and not **排他モード (Exclusive Mode)**.
+
+### 5-1501-0042
+
+The e-amusement Cloud servers are down for maintenance.
+
+### 5-1512-1041
+
+You are attempting to run the full version of beatmania IIDX INFINITAS without the necessary subscription. ***Stop it.***
+
+### 5-1548-0002
+
+The game/launcher is unable to find the Visual C++ 2010 runtime.
+
+### 5-1560-0002
+
+Sound data create error. GStreamer does not have the necessary plugin for decoding the WMA-based containers in newer IIDX songs. This can be resolved by installing `gst-plugins-ugly`.
+
+### 5-1564-5011
+
+Unknown. Possibly related to your internet.
+
+### 5-1591-0002
+
+**FPS check error**. You'll mainly see this if beatmania IIDX INFINITAS is running at a FPS higher than 60 or 120, depending on what mode you're using.
+
+Also, _please don't mess with your refresh rate setting while the game is running_.
+
+### 5-1601-0013
+
+The beatmania IIDX INFINITAS launcher is unable to locate the registry keys for either the install directory (`InstallDir`), resource directory (`ResourceDir`), or both.
+
+### 5-1601-0016
+
+The beatmania IIDX INFINITAS launcher was able to locate the necessary registry keys, but the path associated with `InstallDir` points to a location that is either invalid or doesn't exist.
+
+### 5-1601-0017
+
+Same as above, but the fault is within `ResourceDir` instead.
+
+## SOUND VOLTEX EXCEED GEAR コナステ
+
+*\<placeholder\>*
+
+## DanceDanceRevolution GRAND PRIX
+
+*\<placeholder\>*
+
+## GITADORA コナステ
+
+*\<placeholder\>*
+
+## ノスタルジア // NOSTALGIA
+
+*\<placeholder\>*
+
+## pop'n music Lively
+
+*\<placeholder\>*
+
+## ボンバーガール // Bomber Girl
+
+*\<placeholder\>*
+
