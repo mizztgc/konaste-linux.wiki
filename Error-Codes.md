@@ -6,6 +6,25 @@ This page covers various error codes you may come across while playing.
 
 ---
 
+## All Games
+
+### 5-1601-0013
+
+The game launcher is unable to locate the registry keys for either the install directory (`InstallDir`), resource directory (`ResourceDir`), or both.
+
+> [!TIP]
+> You can use Regedit or `reg query` to check if the keys exist, and add them if necessary:
+>
+> <img width="897" height="530" alt="A terminal output showing the keys of 'HKLM\SOFTWARE\KONAMI\beatmania IIDX INFINITAS' and a Regedit window showing the same" src="https://github.com/user-attachments/assets/75a4f4c1-224d-4d42-af0c-7ecde240359d" />
+
+### 5-1601-0016
+
+The game launcher was able to locate the necessary registry keys, but the path associated with `InstallDir` points to a location that is either invalid or doesn't exist.
+
+### 5-1601-0017
+
+Same as above, but the fault is within `ResourceDir` instead.
+
 ## beatmania IIDX INFINITAS
 
 ### 5-1501-0003
@@ -46,23 +65,6 @@ Unknown. Possibly related to your internet.
 
 > [!WARNING]
 > Do ***NOT*** adjust your display's refresh rate while the game is running!
-
-### 5-1601-0013
-
-The beatmania IIDX INFINITAS launcher is unable to locate the registry keys for either the install directory (`InstallDir`), resource directory (`ResourceDir`), or both.
-
-> [!TIP]
-> You can use Regedit or `reg query` to check if the keys exist, and add them if necessary:
->
-> <img width="897" height="530" alt="A terminal output showing the keys of 'HKLM\SOFTWARE\KONAMI\beatmania IIDX INFINITAS' and a Regedit window showing the same" src="https://github.com/user-attachments/assets/75a4f4c1-224d-4d42-af0c-7ecde240359d" />
-
-### 5-1601-0016
-
-The beatmania IIDX INFINITAS launcher was able to locate the necessary registry keys, but the path associated with `InstallDir` points to a location that is either invalid or doesn't exist.
-
-### 5-1601-0017
-
-Same as above, but the fault is within `ResourceDir` instead.
 
 ## SOUND VOLTEX EXCEED GEAR コナステ
 
