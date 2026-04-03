@@ -84,7 +84,9 @@ Unknown. Possibly related to your internet.
 
 ## pop'n music Lively
 
-*\<placeholder\>*
+### ReadErr
+
+Unknown.
 
 ## ボンバーガール // Bomber Girl
 
