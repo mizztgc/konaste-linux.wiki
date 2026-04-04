@@ -25,6 +25,10 @@ The game launcher was able to locate the necessary registry keys, but the path a
 
 Same as above, but the fault is within `ResourceDir` instead.
 
+### ReadErr
+
+Unknown. This is related a change made with Wine 11.5 that breaks the updaters.
+
 ## beatmania IIDX INFINITAS
 
 ### 5-1501-0003
@@ -83,10 +87,6 @@ Unknown. Possibly related to your internet.
 *\<placeholder\>*
 
 ## pop'n music Lively
-
-### ReadErr
-
-Unknown.
 
 ## ボンバーガール // Bomber Girl
 
