@@ -27,7 +27,7 @@ Same as above, but the fault is within `ResourceDir` instead.
 
 ### ReadErr
 
-Unknown. This is related a change made with Wine 11.5 that breaks the updaters.
+Unknown. This is related a change made with Wine 11.5 that breaks the updaters (see: #12).
 
 ## beatmania IIDX INFINITAS
 
