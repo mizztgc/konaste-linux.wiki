@@ -88,6 +88,10 @@ Unknown. Possibly related to your internet.
 
 ## pop'n music Lively
 
+### 5-1500-0008
+
+Window initialize error. Manually set your display's refresh rate to 60Hz or play in windowed mode.
+
 ## ボンバーガール // Bomber Girl
 
 *\<placeholder\>*
