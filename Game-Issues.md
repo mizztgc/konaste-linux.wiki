@@ -69,12 +69,10 @@ See [Error Codes#5-1501-0003](https://github.com/mizztgc/konaste-linux/wiki/Erro
 
 ## SOUND VOLTEX EXCEED GEAR
 
-### Live2D models not rendering
+### Live2D models not rendering ([#13](https://github.com/mizztgc/konaste-linux/issues/13))
 
 You are missing some necessary DirectX 9.0c libraries. If you have `winetricks` installed, run the following in a terminal:
 
 ```sh
 WINEPREFIX=$HOME/.local/share/konaste winetricks d3dx9 d3dx9_43 d3dcompiler_43
 ```
-
-([#13](https://github.com/mizztgc/konaste-linux/issues/13))
