@@ -5,14 +5,24 @@ This page is for documenting issues you may come across with each Konaste game w
 > [!NOTE]
 > If you're specifically looking for error codes, [click here](https://github.com/mizztgc/konaste-linux/wiki/Error-Codes).
 
-## All Games
+## All/Some Games
+
+These issues affect either all or a couple games.
 
 ### The game launcher's settings application does not open
 
 Each Konaste game (except Bomber Girl) have a separate application for adjusting settings before launch. The settings application utilizes the \.NET framework, which Wine/Proton does not support without the **mono** framework installed. The solution to this issue is to install the `wine-mono` package from your distribution's package manager.
 
-> [!NOTE]
-> If your distribution does not package `wine-mono`, you will need to install it manually (unless you installed it through the pop-up that shows during the prefix's initialization). You can learn more about `wine-mono` and how to install it [here](https://gitlab.winehq.org/wine/wine/-/wikis/Wine-Mono).
+> [!TIP]
+> When initializing or updating the prefix, you may see a pop-up asking if you want to download & install the version of mono that is compatible with your build of Wine. This only happens if Wine cannot find the `wine-mono` installer that's compatible with the build of Wine on your system. You can allow the installation if you'd wish.
+>
+> If you also see a pop-up asking if you'd like to install `wine-gecko`, you can say no. It's not needed for the games to work.
+
+### The game fails to initialize the display on Wayland
+
+Due to how Wayland is coded, it only exposes the display's current refresh rate to all applications, \"mainly for security reasons\". Additionally, it doesn't allow for Wine nor the game to adjust the resolution & refresh rate as needed, like on Windows and when running on X11 sessions (assuming `xrandr` is installed). As a result, in some games like beatmania IIDX INFINITAS & pop'n music Lively, you may see an error message once the game window is created. SOUND VOLTEX will opt to use software vsync, which may cause jittering & latency issues.
+
+Unfortunately, the only fix for this issue is to manually set your refresh rate to 60 Hz or 120 Hz (if supported by your display; also recommended for IIDX). You can leave your resolution as is, but you run the risk of the game window being stretched, mainly on non-16:9 displays.
 
 ### The game stays on a black screen on launch
 
@@ -28,6 +38,17 @@ To get pass this, you will need to switch your audio mode from **WASAPI 排他�
 The rhythm games require PipeWire to output audio at a sample rate of 44100Hz. Konaste Linux gets around this by creating a virtual loopback device (via `pw-loopback`), which is configured for this rate. If you can verify the loopback device is in fact running, check to see if it's muted.
 
 Bomber Girl doesn't require this workaround because it runs on Unity. You know, a ***proper*** game engine.
+
+### Alt-tabbing issues
+
+Each of the games have the issue where alt-tabbing out and back in will cause the window to reappear in the top-left portion of your screen as a tiny box. The solution is to force Wine to use the Wayland driver instead of the default X11 one:
+
+```sh
+WINEPREFIX="$HOME/.local/share/konaste" wine reg add 'HKCU\SOFTWARE\Wine\Drivers' /v 'Graphics' /t 'REG_SZ' /d 'wayland,x11' /f '/reg:64'
+```
+
+> [!WARNING]
+> Ensure your version of Wine was built with and includes the Wayland driver!
 
 ## beatmania IIDX INFINITAS
 
@@ -63,10 +84,6 @@ Now you can go back to IIDX INFINITAS and replay the song that caused the crash 
 > [!TIP]
 > Disabling BGAs can also fix this issue, *but what's the fun in that?*
 
-### 5-1501-0003 error when starting game
-
-See [Error Codes#5-1501-0003](https://github.com/mizztgc/konaste-linux/wiki/Error-Codes#5-1501-0003)
-
 ## SOUND VOLTEX EXCEED GEAR
 
 ### Live2D models not rendering ([#13](https://github.com/mizztgc/konaste-linux/issues/13))
@@ -76,3 +93,27 @@ You are missing some necessary DirectX 9.0c libraries. If you have `winetricks` 
 ```sh
 WINEPREFIX=$HOME/.local/share/konaste winetricks d3dx9 d3dx9_43 d3dcompiler_43
 ```
+
+## DanceDanceRevolution GRAND PRIX
+
+### Download progress stuck at 11 MB
+
+Known issue. I'm unsure why it is happening.
+
+## GITADORA
+
+None so far...
+
+## NOSTALGIA
+
+None so far...
+
+## pop'n music Lively
+
+### Game runs above 60 FPS in windowed mode
+
+This isn't really that much of an issue, per se, but it is notable. This doesn't affect the game speed in any way, unlike IIDX.
+
+## Bomber Girl
+
+None so far...
