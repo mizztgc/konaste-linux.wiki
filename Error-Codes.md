@@ -88,7 +88,9 @@ Unknown. Possibly related to your internet.
 
 ## DanceDanceRevolution GRAND PRIX
 
-*\<placeholder\>*
+### 5-1699-0000
+
+Unknown. May be related to Proton.
 
 ## GITADORA コナステ
 
