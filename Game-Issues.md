@@ -96,9 +96,9 @@ WINEPREFIX=$HOME/.local/share/konaste winetricks d3dx9 d3dx9_43 d3dcompiler_43
 
 ## DanceDanceRevolution GRAND PRIX
 
-### Download progress stuck at 11 MB
+### Background videos do not render
 
-Known issue. I'm unsure why it is happening.
+This has something to do with DXVA2.
 
 ## GITADORA
 
