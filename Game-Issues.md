@@ -55,7 +55,7 @@ WINEPREFIX="$HOME/.local/share/konaste" wine reg add 'HKCU\SOFTWARE\Wine\Drivers
 This is an issue pertaining to GStreamer. You can easily fix this by forcing Wine to use the ffmpeg backend for Media Foundation (requires ffmpeg & Wine 10.0 or later). To do so, open a terminal and run the following command:
 
 ```sh
-WINEPREFIX="$HOME/.local/share/konaste" wine reg add /v 'DisableGstByteStreamHandler' /t 'REG_DWORD' /d 1 /f '/reg:64'
+WINEPREFIX="$HOME/.local/share/konaste" wine reg add 'HKCU\SOFTWARE\Wine\MediaFoundation' /v 'DisableGstByteStreamHandler' /t 'REG_DWORD' /d 1 /f '/reg:64'
 ```
 
 > [!WARNING]
