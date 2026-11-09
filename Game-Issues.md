@@ -35,9 +35,7 @@ To get pass this, you will need to switch your audio mode from **WASAPI 排他�
 
 ### The game has no audio
 
-The rhythm games require PipeWire to output audio at a sample rate of 44100Hz. Konaste Linux gets around this by creating a virtual loopback device (via `pw-loopback`), which is configured for this rate. If you can verify the loopback device is in fact running, check to see if it's muted.
-
-Bomber Girl doesn't require this workaround because it runs on Unity. You know, a ***proper*** game engine.
+**beatmania IIDX INFINITAS** & **SOUND VOLTEX EXCEED GEAR** require PipeWire to output audio at a sample rate of 44100Hz. Konaste Linux gets around this by creating a virtual loopback device (via `pw-loopback`), which is configured for this rate. If you can verify the loopback device is in fact running, check to see if it's muted.
 
 ### Alt-tabbing issues
 
@@ -49,6 +47,14 @@ WINEPREFIX="$HOME/.local/share/konaste" wine reg add 'HKCU\SOFTWARE\Wine\Drivers
 
 > [!WARNING]
 > Ensure your version of Wine was built with and includes the Wayland driver!
+
+### No BGAs in DanceDanceRevolution GRAND PRIX & GITADORA
+
+This is an issue pertaining to GStreamer. You can easily fix this by forcing Wine to use the ffmpeg backend for Media Foundation:
+
+```
+WINEPREFIX="$HOME/.local/share/konaste wine reg add /v 'DisableGstByteStreamHandler' /t 'REG_DWORD' /d 1 /f '/reg:64'
+```
 
 ## beatmania IIDX INFINITAS
 
@@ -96,9 +102,7 @@ WINEPREFIX=$HOME/.local/share/konaste winetricks d3dx9 d3dx9_43 d3dcompiler_43
 
 ## DanceDanceRevolution GRAND PRIX
 
-### Background videos do not render
-
-This has something to do with DXVA2.
+None so far...
 
 ## GITADORA
 
