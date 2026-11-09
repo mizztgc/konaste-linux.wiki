@@ -33,9 +33,11 @@ To get pass this, you will need to switch your audio mode from **WASAPI 排他�
 > [!IMPORTANT]
 > **SOUND VOLTEX EXCEED GEAR** also has an option for DirectSound, which does work under Wine/Proton, ***but it is highly discouraged***. Additionally, ***do not enable the low latency mode, otherwise the game will crash***!
 
-### The game has no audio
+### No audio in IIDX & SOUND VOLTEX
 
-**beatmania IIDX INFINITAS** & **SOUND VOLTEX EXCEED GEAR** require PipeWire to output audio at a sample rate of 44100Hz. Konaste Linux gets around this by creating a virtual loopback device (via `pw-loopback`), which is configured for this rate. If you can verify the loopback device is in fact running, check to see if it's muted.
+**beatmania IIDX INFINITAS** & **SOUND VOLTEX EXCEED GEAR** require PipeWire to output audio at a sample rate of 44100 Hz. By default, PipeWire, the audio/video daemon used on most recent Linux distros, is configured to output audio at a sample rate of 48000 Hz. Because of this, it results in both games not being able to output audio. Konaste Linux gets around this by creating a virtual loopback device (via `pw-loopback`), which is configured for this rate.
+
+If you can verify the loopback device is in fact running, check to see if it's muted.
 
 ### Alt-tabbing issues
 
@@ -50,11 +52,14 @@ WINEPREFIX="$HOME/.local/share/konaste" wine reg add 'HKCU\SOFTWARE\Wine\Drivers
 
 ### No BGAs in DanceDanceRevolution GRAND PRIX & GITADORA
 
-This is an issue pertaining to GStreamer. You can easily fix this by forcing Wine to use the ffmpeg backend for Media Foundation:
+This is an issue pertaining to GStreamer. You can easily fix this by forcing Wine to use the ffmpeg backend for Media Foundation (requires ffmpeg & Wine 10.0 or later). To do so, open a terminal and run the following command:
 
+```sh
+WINEPREFIX="$HOME/.local/share/konaste" wine reg add /v 'DisableGstByteStreamHandler' /t 'REG_DWORD' /d 1 /f '/reg:64'
 ```
-WINEPREFIX="$HOME/.local/share/konaste wine reg add /v 'DisableGstByteStreamHandler' /t 'REG_DWORD' /d 1 /f '/reg:64'
-```
+
+> [!WARNING]
+> Using ffmpeg as your Media Foundation backend instead of GStreamer may cause issues with newer songs in **beatmania IIDX INFINITAS**!
 
 ## beatmania IIDX INFINITAS
 
