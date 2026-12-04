@@ -72,6 +72,8 @@ There have been some efforts to patch gstreamer's WMA decoding to fix this issue
 > [!IMPORTANT]
 > This fork of GE-Proton requires the use of [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher), which is not currently supported with Konaste Linux.
 
+Additionally, switching Wine's Media Foundation backend to ffmpeg introduces another issue: the base track and keysounds turn into loud static. The cause for this is still unknown, but it could probably be due to ffmpeg decoding the audio at an incorrect bit quality and/or sample rate.
+
 ### Game crashes after logo splash screen
 
 This is due to your system not having the necessary H.264 codecs installed. You can fix this issue by installing `gst-plugins-ugly`, which features the necessary plugin for decoding the menu BGAs.
